@@ -1,6 +1,10 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/aide", "destination": "https://aide.axina.pro", "permanent": false },
+    { "source": "/aide/:chemin*", "destination": "https://aide.axina.pro/:chemin*", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/assets/axina.(css|js)",
